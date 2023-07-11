@@ -125,8 +125,14 @@ Tasks:
 
 Next meeting is on the 13th at 7:30 PM.
 
+Next:
+
+# 07/11/2023 or 07/13/2023:
+
 Up Next discussion:
 
 App/Repo name change:
  "AchievAIm"
 Achievaim
+
+Ask to move discussions from Discord to Discussions potentially. 
