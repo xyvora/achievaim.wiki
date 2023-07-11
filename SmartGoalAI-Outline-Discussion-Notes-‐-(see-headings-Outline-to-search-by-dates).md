@@ -135,4 +135,4 @@ App/Repo name change:
  "AchievAIm"
 Achievaim
 
-Ask to move discussions from Discord to Discussions potentially. 
+Ask to move discussions from Discord to Discussions potentially or could we add https://discord.com/application-directory/761269120691470357 to the Discord conversation?
