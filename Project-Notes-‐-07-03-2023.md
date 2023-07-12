@@ -1,0 +1,13 @@
+# Project Notes - 07/03/2023:
+- Build in public to engage the public in joining the development.
+- Build in public.
+- Login page.
+- Protection of the routes to the backend.
+- Application of tokens JWT.
+- Release date: 17th tentative. 
+- Users can use the app locally.
+- Do a release and provide instructions for local usage.
+- Build the ability to login locally.
+- Update the font color and remove the setting.
+- Add a link to the dropdown menu.
+- Add a link back to the app when a calendar event is created.
